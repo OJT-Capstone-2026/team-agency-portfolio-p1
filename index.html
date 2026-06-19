@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Agency Portfolio | Enterprise Vanilla JS developers</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="We are a highly skilled engineering team building production-ready, performant web applications using 100% pure vanilla JavaScript. Explore our OJT projects, core skills, and dev processes.">
+  <meta name="keywords" content="Vanilla JS, Developer Portfolio, OJT Projects, Javascript, Software Engineering Team, UI/UX">
+  <meta name="author" content="Aditya Vawhal, Arman Patel, Anoop Vishwakarma, Ashu Singh, Kaif Khan">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Team Agency Portfolio | Pure JavaScript Engineering">
+  <meta property="og:description" content="Highly modular enterprise-grade portfolios, games, API tools, and task boards built entirely in JavaScript.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon placeholder (Font Awesome icon used) -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Core Layout & Custom Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ── NAVIGATION HEADER ── -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__brand" id="nav-brand" aria-label="Team Agency Brand Logo">
+        <span class="navbar__brand-icon"><i class="fa-solid fa-terminal"></i></span>
+        <span>A3AK.</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="navbar__nav" aria-label="Desktop navigation menu">
+        <a href="#about" class="navbar__link">About</a>
+        <a href="#team" class="navbar__link">Team</a>
+        <a href="#projects" class="navbar__link">Projects</a>
+        <a href="#skills" class="navbar__link">Skills</a>
+        <a href="#process" class="navbar__link">Process</a>
+        <a href="#contact" class="navbar__link">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <!-- Theme Switch Toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch Theme Toggle">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+
+        <!-- Mobile Hamburg Menu Button -->
+        <button class="navbar__hamburger" id="navbar-hamburger" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Overlay Dropdown -->
+    <nav class="navbar__mobile-menu" id="navbar-mobile-menu" aria-label="Mobile navigation menu">
+      <a href="#about" class="navbar__link">About</a>
+      <a href="#team" class="navbar__link">Team</a>
+      <a href="#projects" class="navbar__link">Projects</a>
+      <a href="#skills" class="navbar__link">Skills</a>
+      <a href="#process" class="navbar__link">Process</a>
+      <a href="#contact" class="navbar__link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ── 1. HERO SECTION ── -->
+    <section class="hero nav-offset" id="hero">
+      <!-- Background elements -->
+      <canvas id="particles-canvas"></canvas>
+      <div class="hero-grid-bg"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__eyebrow">
+          <i class="fa-solid fa-code"></i> 100% Vanilla JavaScript Architecture
+        </div>
+        <h1 class="hero__title">
+          Building Modern Web Experiences Through <span class="animate-gradient">Pure JavaScript</span>
+        </h1>
+        <p class="hero__subtitle">
+          We are a team of developers building enterprise-grade applications, creating high-performance components with zero external framework dependencies.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn-primary btn-lg">View Our Work</a>
+          <a href="https://github.com/aditya-vawhal/team-agency-portfolio" target="_blank" class="btn btn-outline btn-lg" rel="noopener noreferrer">
+            <i class="fa-brands fa-github"></i> GitHub Repository
+          </a>
+        </div>
+
+        <!-- Stat strip calculated dynamically in JS -->
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="hero__stat-number stat-count" id="hero-stat-members">5</div>
+            <div class="hero__stat-label">Core Developers</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-number stat-count" id="hero-stat-projects">6</div>
+            <div class="hero__stat-label">OJT Projects</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-number">100%</div>
+            <div class="hero__stat-label">Vanilla Stack</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-number">10</div>
+            <div class="hero__stat-label">OJT Score</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 2. ABOUT AGENCY SECTION ── -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <!-- Text left -->
+          <div class="reveal-left">
+            <span class="section__label"><i class="fa-solid fa-building"></i> Agency Profile</span>
+            <h2 class="section__title">Creating High-Performance Web Software</h2>
+            <p class="section__subtitle" style="margin-bottom: var(--space-4);">
+              Our engineering agency specializes in high-fidelity JavaScript code, building resilient client interfaces and robust async integrations that load instantly and perform flawlessly.
+            </p>
+            <p>
+              By bypassing the overhead of modern Javascript compilation systems, we write direct, native ES6+ logic that runs at the speed of browser compilers.
+            </p>
+
+            <div class="about__values">
+              <div class="about__value-card">
+                <div class="about__value-icon"><i class="fa-solid fa-bullseye" style="color: var(--color-primary-light);"></i></div>
+                <h4 class="about__value-title">Our Mission</h4>
+                <p class="about__value-desc">Deliver hyper-performance code while raising architectural standards for standard web projects.</p>
+              </div>
+              <div class="about__value-card">
+                <div class="about__value-icon"><i class="fa-solid fa-eye" style="color: var(--color-accent-light);"></i></div>
+                <h4 class="about__value-title">Our Vision</h4>
+                <p class="about__value-desc">Pioneer scalable web systems built with raw browser standards and clean design paradigms.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Decorative right panel -->
+          <div class="reveal-right">
+            <div class="card float" style="padding: var(--space-8);">
+              <h3 style="margin-bottom: var(--space-4);"><i class="fa-solid fa-network-wired" style="color: var(--color-primary-light); margin-right: var(--space-2);"></i> Core Beliefs</h3>
+              <ul style="display: flex; flex-direction: column; gap: var(--space-4);">
+                <li style="display: flex; gap: var(--space-3); align-items: start;">
+                  <span class="badge badge-success"><i class="fa-solid fa-circle-check"></i></span>
+                  <div>
+                    <strong>Minimalism:</strong> Focus on clean, necessary features over heavy libraries.
+                  </div>
+                </li>
+                <li style="display: flex; gap: var(--space-3); align-items: start;">
+                  <span class="badge badge-success"><i class="fa-solid fa-circle-check"></i></span>
+                  <div>
+                    <strong>Performance:</strong> Achieving 100/100 Lighthouse scores through natural DOM compilation.
+                  </div>
+                </li>
+                <li style="display: flex; gap: var(--space-3); align-items: start;">
+                  <span class="badge badge-success"><i class="fa-solid fa-circle-check"></i></span>
+                  <div>
+                    <strong>Accessability:</strong> Semantic HTML nodes structured to meet screen reader standards.
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 3. TEAM SHOWCASE SECTION ── -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label"><i class="fa-solid fa-users"></i> The Engineers</span>
+          <h2 class="section__title">Our Elite Development Team</h2>
+          <p class="section__subtitle">Meet the specialized engineers directing structural logic, UI/UX systems, and integration components.</p>
+        </div>
+
+        <!-- Rendered dynamically in JS -->
+        <div class="grid-3" id="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── 4. OJT PROJECT SHOWCASE SECTION ── -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label"><i class="fa-solid fa-folder-open"></i> Portfolio</span>
+          <h2 class="section__title">OJT Project Showcase</h2>
+          <p class="section__subtitle">Explore the six applications built with clean vanilla scripting and modular interface libraries.</p>
+        </div>
+
+        <!-- Rendered dynamically in JS -->
+        <div class="grid-3" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── 5. SKILLS SECTION ── -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label"><i class="fa-solid fa-award"></i> Capabilities</span>
+          <h2 class="section__title">Engineering Stack & Skills</h2>
+          <p class="section__subtitle">Our core capabilities cover the full range of modern responsive web development standards.</p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Column 1: Core frontend -->
+          <div class="card reveal-left">
+            <h3 class="skills__category-title">Core Web Standards</h3>
+            
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__label">Frontend Architecture (HTML5 & CSS3)</span>
+                <span class="skill-bar__value">95%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-percent="95%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__label">Pure JavaScript Engine (ES6+)</span>
+                <span class="skill-bar__value">90%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-percent="90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__label">Responsive Layout Systems</span>
+                <span class="skill-bar__value">98%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-percent="98%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Backend integration -->
+          <div class="card reveal-right">
+            <h3 class="skills__category-title">System & Integration</h3>
+
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__label">API Integration & Async Systems</span>
+                <span class="skill-bar__value">88%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-percent="88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__label">Git Workflows & CI/CD Pipelines</span>
+                <span class="skill-bar__value">85%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-percent="85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar">
+              <div class="skill-bar__header">
+                <span class="skill-bar__label">Unit Testing & QA Automation</span>
+                <span class="skill-bar__value">80%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-percent="80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 6. DEVELOPMENT PROCESS TIMELINE ── -->
+    <section class="section section--alt" id="process">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label"><i class="fa-solid fa-code-fork"></i> Workflow</span>
+          <h2 class="section__title">Development Process</h2>
+          <p class="section__subtitle">A clear breakdown of how we design, write, deploy, and verify software deliverables.</p>
+        </div>
+
+        <div class="process__timeline reveal">
+          <div class="timeline">
+            <!-- Planning -->
+            <div class="timeline-item">
+              <div class="timeline-item__content-left">
+                <span class="timeline-item__phase">Phase 01</span>
+                <h3 class="timeline-item__title">Planning & Requirements</h3>
+                <p class="timeline-item__desc">Analyzing and scoping deliverables, creating data architecture definitions, and establishing key-value layouts before styling or writing components.</p>
+              </div>
+              <div class="timeline-item__dot"><i class="fa-solid fa-compass"></i></div>
+              <div class="timeline-item__content-right">
+                <span class="timeline-item__phase">Phase 01</span>
+                <h3 class="timeline-item__title">Planning & Requirements</h3>
+                <p class="timeline-item__desc">Analyzing and scoping deliverables, creating data architecture definitions, and establishing key-value layouts before styling or writing components.</p>
+              </div>
+            </div>
+
+            <!-- Design -->
+            <div class="timeline-item">
+              <div class="timeline-item__content-left">
+                <span class="timeline-item__phase">Phase 02</span>
+                <h3 class="timeline-item__title">Interface Design</h3>
+                <p class="timeline-item__desc">Developing a clean design system using modular CSS tokens, variables, and typography. Defining light/dark templates and structural grids.</p>
+              </div>
+              <div class="timeline-item__dot"><i class="fa-solid fa-pen-nib"></i></div>
+              <div class="timeline-item__content-right">
+                <span class="timeline-item__phase">Phase 02</span>
+                <h3 class="timeline-item__title">Interface Design</h3>
+                <p class="timeline-item__desc">Developing a clean design system using modular CSS tokens, variables, and typography. Defining light/dark templates and structural grids.</p>
+              </div>
+            </div>
+
+            <!-- Development -->
+            <div class="timeline-item">
+              <div class="timeline-item__content-left">
+                <span class="timeline-item__phase">Phase 03</span>
+                <h3 class="timeline-item__title">Modular Construction</h3>
+                <p class="timeline-item__desc">Writing object-oriented JS data matrices and implementing ES6 core modules for navigation, theming, stats counting, and validations.</p>
+              </div>
+              <div class="timeline-item__dot"><i class="fa-solid fa-laptop-code"></i></div>
+              <div class="timeline-item__content-right">
+                <span class="timeline-item__phase">Phase 03</span>
+                <h3 class="timeline-item__title">Modular Construction</h3>
+                <p class="timeline-item__desc">Writing object-oriented JS data matrices and implementing ES6 core modules for navigation, theming, stats counting, and validations.</p>
+              </div>
+            </div>
+
+            <!-- Testing -->
+            <div class="timeline-item">
+              <div class="timeline-item__content-left">
+                <span class="timeline-item__phase">Phase 04</span>
+                <h3 class="timeline-item__title">QA & Testing</h3>
+                <p class="timeline-item__desc">Executing detailed boundary tests on form elements, testing storage parameters, and verifying layout fidelity across active viewports.</p>
+              </div>
+              <div class="timeline-item__dot"><i class="fa-solid fa-vial"></i></div>
+              <div class="timeline-item__content-right">
+                <span class="timeline-item__phase">Phase 04</span>
+                <h3 class="timeline-item__title">QA & Testing</h3>
+                <p class="timeline-item__desc">Executing detailed boundary tests on form elements, testing storage parameters, and verifying layout fidelity across active viewports.</p>
+              </div>
+            </div>
+
+            <!-- Deployment -->
+            <div class="timeline-item">
+              <div class="timeline-item__content-left">
+                <span class="timeline-item__phase">Phase 05</span>
+                <h3 class="timeline-item__title">Review & Deployment</h3>
+                <p class="timeline-item__desc">Setting up stable staging setups on Vercel/GitHub Pages, implementing CI review webhooks, and pushing production builds.</p>
+              </div>
+              <div class="timeline-item__dot"><i class="fa-solid fa-rocket"></i></div>
+              <div class="timeline-item__content-right">
+                <span class="timeline-item__phase">Phase 05</span>
+                <h3 class="timeline-item__title">Review & Deployment</h3>
+                <p class="timeline-item__desc">Setting up stable staging setups on Vercel/GitHub Pages, implementing CI review webhooks, and pushing production builds.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 7. STATISTICS DASHBOARD ── -->
+    <section class="section" id="statistics">
+      <div class="container reveal">
+        <div class="section__header">
+          <span class="section__label"><i class="fa-solid fa-chart-line"></i> Analytics</span>
+          <h2 class="section__title">Our Code in Metrics</h2>
+          <p class="section__subtitle">Visual stats aggregating all actions across six OJT repositories, including issues, commits, and pull requests.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-card__number stat-count" id="stat-projects">0</div>
+            <div class="stat-card__label">Active Projects</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number stat-count" id="stat-members">0</div>
+            <div class="stat-card__label">Team Members</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number stat-count" id="stat-commits">0</div>
+            <div class="stat-card__label">Git Commits</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number stat-count" id="stat-prs">0</div>
+            <div class="stat-card__label">Pull Requests</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number stat-count" id="stat-issues">0</div>
+            <div class="stat-card__label">PR Reviews</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 8. CONTACT FORM SECTION ── -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <!-- Information Col -->
+          <div class="reveal-left">
+            <span class="section__label"><i class="fa-solid fa-envelope"></i> Get In Touch</span>
+            <h2 class="section__title">Start a Project With Us</h2>
+            <p class="section__subtitle" style="margin-bottom: var(--space-8);">
+              Send us a description of your project. We respond to all RFPs and engineering briefs within 24 hours.
+            </p>
+
+            <div class="contact__info-item">
+              <div class="contact__info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h4 class="contact__info-title">Headquarters</h4>
+                <p class="contact__info-text">100 Tech Hub, Suite 400, SF, CA</p>
+              </div>
+            </div>
+
+            <div class="contact__info-item">
+              <div class="contact__info-icon"><i class="fa-solid fa-paper-plane"></i></div>
+              <div>
+                <h4 class="contact__info-title">Email Address</h4>
+                <p class="contact__info-text">engineering@a3ak-agency.com</p>
+              </div>
+            </div>
+
+            <div class="contact__info-item">
+              <div class="contact__info-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div>
+                <h4 class="contact__info-title">Secure Server PGP Key</h4>
+                <p class="contact__info-text">FP: A3B7 99FF B45A CE1D 8882</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Col -->
+          <div class="card reveal-right">
+            <!-- Validation Error Alert Container (Real-time updates) -->
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" class="form-control" placeholder="Enter your full name" autocomplete="name" required>
+                <span class="form-error" id="name-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-control" placeholder="name@company.com" autocomplete="email" required>
+                <span class="form-error" id="email-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" class="form-control" placeholder="How can we help you?" required>
+                <span class="form-error" id="subject-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message Details</label>
+                <textarea id="message" class="form-control" placeholder="Tell us about your project requirements..." required></textarea>
+                <span class="form-error" id="message-error"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="fa-solid fa-paper-plane"></i> Send Inquiry
+              </button>
+            </form>
+
+            <!-- Success State -->
+            <div class="form-success" id="contact-success">
+              <div class="form-success__icon">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <h3>Inquiry Received</h3>
+              <p style="margin-bottom: var(--space-6);">Thank you for contacting us. One of our engineers will review your request and get back to you shortly.</p>
+              <button class="btn btn-outline" id="contact-reset">
+                <i class="fa-solid fa-rotate-left"></i> Send Another Message
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Logo & Mission -->
+        <div>
+          <a href="#hero" class="navbar__brand" style="margin-bottom: var(--space-4);">
+            <span class="navbar__brand-icon"><i class="fa-solid fa-terminal"></i></span>
+            <span>A3AK.</span>
+          </a>
+          <p class="footer__brand-desc">
+            We are a team of developer specialists building high-fidelity products, leveraging native DOM compilers to write modular, high-speed software architectures.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer__heading">Explore</h4>
+          <ul class="footer__links">
+            <li><a href="#about" class="footer__link">About Us</a></li>
+            <li><a href="#team" class="footer__link">Our Team</a></li>
+            <li><a href="#projects" class="footer__link">OJT Projects</a></li>
+            <li><a href="#skills" class="footer__link">Skill Stack</a></li>
+          </ul>
+        </div>
+
+        <!-- Dev profiles -->
+        <div>
+          <h4 class="footer__heading">Git Links</h4>
+          <ul class="footer__links">
+            <li><a href="https://github.com/aditya-vawhal" target="_blank" class="footer__link" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Aditya Vawhal</a></li>
+            <li><a href="https://github.com/arman-patel" target="_blank" class="footer__link" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Arman Patel</a></li>
+            <li><a href="https://github.com/anoop-vishwakarma" target="_blank" class="footer__link" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Anoop Vishwakarma</a></li>
+            <li><a href="https://github.com/ashu-singh" target="_blank" class="footer__link" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Ashu Singh</a></li>
+            <li><a href="https://github.com/kaif-khan" target="_blank" class="footer__link" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Kaif Khan</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div>
+          <h4 class="footer__heading">Enterprise</h4>
+          <ul class="footer__links">
+            <li><a href="#process" class="footer__link">Process Lifecycle</a></li>
+            <li><a href="docs/architecture.md" class="footer__link"><i class="fa-solid fa-book"></i> Architecture Doc</a></li>
+            <li><a href="#contact" class="footer__link">Start Project</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__copy">
+          &copy; 2026 A3AK Agency Portfolio. Built strictly for the OJT Capstone Requirements under clean software standards.
+        </div>
+        <div class="footer__socials">
+          <a href="https://github.com/aditya-vawhal/team-agency-portfolio" target="_blank" class="footer__social" aria-label="GitHub Repository" rel="noopener noreferrer">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="#" class="footer__social" aria-label="LinkedIn Page">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="#" class="footer__social" aria-label="Twitter Account">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Modules -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
